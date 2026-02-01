@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WebSocket AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="title">
+        <h1>WebSocket AI</h1>
+        <p class="subtitle">Real-time AI demo</p>
+      </div>
+      <div class="status" id="status">
+        <span class="dot"></span>
+        <span class="label">Connecting...</span>
+      </div>
+    </header>
+
+    <main class="chat" id="chat">
+      <div class="messages" id="messages" aria-live="polite"></div>
+      <div class="empty">No messages yet — start the conversation.</div>
+    </main>
+
+    <form class="composer" id="composer" onsubmit="event.preventDefault(); sendMessage();">
+      <textarea id="input" placeholder="Type a message..." rows="1"></textarea>
+      <button type="submit" class="send" title="Send message">Send</button>
+    </form>
+
+    <footer class="app-footer">
+      <small>Built with WebSockets — Local dev</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
